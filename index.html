@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Alondra!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Confetti Canvas -->
+    <canvas id="confetti" class="hidden"></canvas>
+
+    <!-- Main Container -->
+    <div class="container">
+        <div id="countdown-screen" class="screen active">
+            <h1>Happy Birthday<br><span>Alondra!</span></h1>
+            <p>Something special is coming in...</p>
+            <!-- Timer removed as requested -->
+            <!-- Development helper to trigger it early -->
+            <button id="dev-trigger">Surprise Me Now!</button>
+        </div>
+
+        <div id="celebration-screen" class="screen hidden">
+            <h1 class="celebrate-title">Happy Birthday Alondra!</h1>
+            <div class="video-container">
+                <video id="birthday-video" controls>
+                    <source src="assets/birthday.MOV" type="video/mp4">
+                    Your browser does not support HTML video.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bouncing Images (Initially Hidden) -->
+    <img src="assets/img1.jpg" alt="Person 1" class="bouncing-img hidden" id="img1">
+    <img src="assets/img2.jpg" alt="Person 2" class="bouncing-img hidden" id="img2">
+    <img src="assets/img3.jpg" alt="Person 3" class="bouncing-img hidden" id="img3">
+    <img src="assets/img4.jpg" alt="Person 4" class="bouncing-img hidden" id="img4">
+    <img src="assets/img5.jpg" alt="Person 5" class="bouncing-img hidden" id="img5">
+
+    <!-- Confetti library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
