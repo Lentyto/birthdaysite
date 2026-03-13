@@ -124,6 +124,39 @@ button:active {
     transform: translateY(1px) scale(0.98);
 }
 
+/* PIN Input */
+#pin-input {
+    padding: 10px 15px;
+    font-size: 1.5rem;
+    text-align: center;
+    border-radius: 10px;
+    border: 3px solid #ff4081;
+    outline: none;
+    margin-bottom: 10px;
+    width: 150px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #ff4081;
+    font-weight: bold;
+    font-family: 'Fredoka One', cursive;
+    letter-spacing: 5px;
+}
+
+#pin-input::placeholder {
+    color: #ffb8d2;
+    letter-spacing: normal;
+    font-family: 'Nunito', sans-serif;
+    font-weight: normal;
+    font-size: 1.2rem;
+}
+
+.error-msg {
+    color: #ff0000;
+    margin-top: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0px;
+}
+
 /* Celebration Screen Video */
 .celebrate-title {
     animation: popIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;

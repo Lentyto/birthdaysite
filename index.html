@@ -16,12 +16,12 @@
 
     <!-- Main Container -->
     <div class="container">
-        <div id="countdown-screen" class="screen active">
+        <div id="pin-screen" class="screen active">
             <h1>Happy Birthday<br><span>Alondra!</span></h1>
-            <p>Something special is coming in...</p>
-            <!-- Timer removed as requested -->
-            <!-- Development helper to trigger it early -->
-            <button id="dev-trigger">Surprise Me Now!</button>
+            <p>Please enter the secret PIN to continue:</p>
+            <input type="password" id="pin-input" placeholder="PIN" maxlength="4">
+            <button id="pin-submit">Enter</button>
+            <p id="pin-error" class="error-msg hidden">Incorrect PIN. Try again.</p>
         </div>
 
         <div id="celebration-screen" class="screen hidden">

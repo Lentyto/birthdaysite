@@ -1,8 +1,10 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-    const countdownScreen = document.getElementById('countdown-screen');
+    const pinScreen = document.getElementById('pin-screen');
     const celebrationScreen = document.getElementById('celebration-screen');
-    const devTrigger = document.getElementById('dev-trigger');
+    const pinInput = document.getElementById('pin-input');
+    const pinSubmit = document.getElementById('pin-submit');
+    const pinError = document.getElementById('pin-error');
     const video = document.getElementById('birthday-video');
 
     // Bouncing images
@@ -14,15 +16,29 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('img5')
     ];
 
-    // Manual trigger
-    devTrigger.addEventListener('click', () => {
-        triggerCelebration();
+    // PIN trigger
+    pinSubmit.addEventListener('click', checkPin);
+
+    pinInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+            checkPin();
+        }
     });
+
+    function checkPin() {
+        if (pinInput.value === '39') {
+            triggerCelebration();
+        } else {
+            pinError.classList.remove('hidden');
+            pinInput.value = '';
+            pinInput.focus();
+        }
+    }
 
     function triggerCelebration() {
         // Swap screens
-        countdownScreen.classList.add('hidden');
-        countdownScreen.classList.remove('active');
+        pinScreen.classList.add('hidden');
+        pinScreen.classList.remove('active');
 
         celebrationScreen.classList.remove('hidden');
         celebrationScreen.classList.add('active');
